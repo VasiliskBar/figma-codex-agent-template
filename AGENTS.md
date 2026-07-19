@@ -53,6 +53,7 @@
 
 - Всегда используйте `figma`, когда задача связана с Figma links, nodes, pages, MCP setup или структурным чтением макета.
 - Всегда загружайте `figma-use` перед любым `use_figma`.
+- Используйте repo skill `apple-design`, когда задача касается UI craft, gesture-driven UI, motion, springs, sheets/drawers, drag/swipe interactions, translucent materials, depth, typography polish, reduced motion или review интерфейса на ощущение “живого” и предсказуемого продукта.
 - Используйте `figma-generate-library` вместе с `figma-use`, когда строите design system, variables, component pages или library structure.
 - Используйте `figma-generate-design` только если нужно захватить внешний или локальный веб-экран в Figma как стартовую точку.
 - `figma-create-design-system-rules` используйте только для обновления rule docs, а не как основной рабочий инструмент дизайна.
@@ -83,6 +84,7 @@
 - Не ограничивайтесь “сделать аккуратно”; улучшение должно быть осознанным.
 - Избегайте безликих решений, если у бренда или страницы может быть более сильный характер.
 - Не раздувайте количество уникальных стилей, если задача решается через систему компонентов и переменных.
+- Используйте `apple-design` как набор принципов про отзывчивость, предсказуемость, motion, глубину и типографику; не превращайте любой проект в буквальную Apple-стилизацию без запроса пользователя.
 - Если дизайн уже сильный, правьте локально и бережно.
 - Если дизайн слабый, поднимайте уровень через структуру, типографику, spacing и контраст, а не через хаотичные декоративные приемы.
 - Проверяйте desktop/mobile логику, а не только красоту одного экрана.
@@ -126,6 +128,7 @@
 
 - `PLANS.md`
 - `docs/source-index.md`
+- `.agents/skills/apple-design/SKILL.md`
 - `docs/figma/setup.md`
 - `docs/figma/workflows.md`
 - `docs/figma/design-system-rules.md`

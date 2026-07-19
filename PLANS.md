@@ -43,6 +43,7 @@ Keep it concise, current, and operational.
 - Default work surface: Figma design file.
 - Default scope: only the file, page, frame, or node named by the user.
 - Default output: editable Figma layout, component, design system page, or review.
+- Repo skill `apple-design`: use for UI craft, interaction feel, motion, materials/depth, typography polish, and accessibility checks.
 - Code handoff: outside the default mode unless the user explicitly asks.
 - Code Connect: optional and not part of ordinary design work.
 
@@ -59,3 +60,4 @@ Keep it concise, current, and operational.
 | Date | Area | What changed | Evidence | Notes |
 | --- | --- | --- | --- | --- |
 | 2026-07-19 | Repository setup | Prepared the Figma-only Codex agent template for GitHub publishing | `AGENTS.md`, `README.md`, `docs/figma/`, `PLANS.md` | Initial template scope follows the Tilda repository pattern |
+| 2026-07-19 | Repo skill | Added Apple-inspired UI craft skill for interface feel, motion, materials, typography, and accessibility | `.agents/skills/apple-design/SKILL.md`, `AGENTS.md`, `docs/figma/workflows.md` | Use as principles, not automatic Apple visual styling |

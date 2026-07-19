@@ -12,6 +12,7 @@
 - Выбран workflow из `docs/figma/workflows.md`.
 - Если задача новая, заполнен или хотя бы проговорен `docs/figma/brief-template.md`.
 - Если нужен визуальный ресерч, обновлен `docs/figma/references.md`.
+- Если задача про motion, gesture UI, depth/materials, typography polish или “ощущение” интерфейса, подключен `apple-design`.
 
 ## Перед правками в Figma
 
@@ -35,6 +36,7 @@
 - Проверены hierarchy, spacing, typography и CTA visibility.
 - Если есть mobile, он не выглядит как механически сжатый desktop.
 - Если есть system changes, они не ломают консистентность файла.
+- Если использовался `apple-design`, проверены feedback, spatial consistency, reduced motion, materials/depth и то, что дизайн не стал буквальной Apple-копией без причины.
 - Все важные договоренности при необходимости занесены в `docs/figma/decisions.md`.
 
 ## Troubleshooting Checklist

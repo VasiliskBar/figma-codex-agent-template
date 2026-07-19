@@ -22,6 +22,7 @@
 
 - `AGENTS.md` — главный operational contract для Codex как Figma-дизайнера.
 - `PLANS.md` — короткий рабочий статус и текущий фокус шаблона.
+- `.agents/skills/apple-design/SKILL.md` — repo-scoped skill для UI craft, motion, gesture-driven интерфейсов, материалов, глубины, типографики и accessibility.
 - `docs/source-index.md` — список официальных источников, которые стоит перепроверять перед чувствительными задачами.
 - `docs/figma/setup.md` — как подключить и проверить Figma-доступ.
 - `docs/figma/workflows.md` — сценарии работы: аудит, редизайн, новый экран, responsive, design system.
@@ -43,6 +44,10 @@
 5. Если проект новый, сначала заполни `docs/figma/brief-template.md`.
 6. Если нужен визуальный ресерч, собери ссылки в `docs/figma/references.md`.
 7. После первой сессии зафиксируй договоренности в `docs/figma/decisions.md`.
+
+## Repo Skills
+
+- `apple-design` — включать для задач, где важны ощущение интерфейса, motion, gesture logic, sheets/drawers, depth/materials, typography polish, accessibility и reduced motion. Использовать как принципы качества, а не как обязательную Apple-стилизацию.
 
 ## Suggested GitHub Usage
 

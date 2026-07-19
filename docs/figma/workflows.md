@@ -10,6 +10,7 @@
 | Responsive adaptation | `figma`, `figma-use` | `get_design_context`, `use_figma`, `get_screenshot` | Согласованные desktop/mobile версии |
 | Design system / library setup | `figma-generate-library`, `figma-use` | `search_design_system`, `use_figma`, `get_screenshot`, `get_metadata` | Переменные, компоненты, страницы и система внутри Figma |
 | Reference research / art direction | `figma` | read-only review + curated links outside Figma | Подобранное направление и список референсов |
+| UI craft / motion review | `figma`, `apple-design` | `get_design_context`, `get_screenshot`, при правках `use_figma` | Улучшенная отзывчивость, motion-логика, глубина, материалы, типографика и accessibility |
 
 ## Workflow 1: Audit Existing Screen
 
@@ -40,6 +41,8 @@
 3. Перед write-операцией назвать планируемые изменения.
 4. Вносить правки в Figma через последовательные `use_figma` вызовы.
 5. После крупных шагов проверять результат screenshot'ом.
+
+Если правки затрагивают motion, gesture-driven UI, sheets/drawers, translucent materials, depth, typography polish или ощущение “нативности”, подключить `apple-design` и использовать его как craft-checklist.
 
 Подходит для:
 
@@ -119,3 +122,24 @@
 5. Только после этого переходить к дизайну.
 
 Это хорошая практика. Она уменьшает случайность решений и помогает держать единый художественный вектор.
+
+## Workflow 7: UI Craft / Motion Review
+
+Использовать, когда нужно повысить качество интерфейса без полного редизайна.
+
+Порядок:
+
+1. Прочитать нужный frame или page и получить screenshot.
+2. Подключить `apple-design`.
+3. Проверить:
+   - мгновенность feedback;
+   - предсказуемость движения;
+   - spatial consistency;
+   - depth/material logic;
+   - typography hierarchy;
+   - reduced-motion и accessibility.
+4. Разделить рекомендации на:
+   - можно поправить прямо в Figma;
+   - нужно учесть при прототипировании или реализации;
+   - не подходит бренду или текущей задаче.
+5. При write-правках менять только визуальные и структурные слои в заданном scope.
