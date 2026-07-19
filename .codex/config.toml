@@ -1,0 +1,9 @@
+# Optional Codex project configuration.
+# Keep this file conservative unless the installed Codex build documents
+# the exact keys you want to enable.
+#
+# By default, this template keeps PLANS.md as a human-facing operational file.
+#
+# Example keys to verify against your installed Codex version before enabling:
+# project_doc_max_bytes = 65536
+# project_doc_fallback_filenames = ["PLANS.md"]
